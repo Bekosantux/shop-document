@@ -22,6 +22,11 @@ sidebar_position: 1
 次に複製されたアバターを選択し、`Unity上部メニュー > ツール > Avagraphy > Material Duplicator` を開きます。  
 アバターに含まれるマテリアルが全て選択したフォルダに複製され、置き換えられます。
 
+:::tip
+衣装違いのアバターを複製する場合、同じ場所にマテリアルを複製すれば、（マテリアル名が同じなら）自動的にマテリアルが使い回されます。  
+アバター側のマテリアルを再設定する必要はありません。
+:::
+
 ### 2. Avagraphyをシーン上に配置する
     1. Hierarchy上で `右クリック>Avagraphy>セットアップ` または `Unity上部メニュー>ツール>Avagraphy>Setup (Select) Avagraphy` を選択
     1. `[Avagraphy]` という名前のGameObjectが生成されるので、選択してアバター欄に撮影したいアバターを指定する
