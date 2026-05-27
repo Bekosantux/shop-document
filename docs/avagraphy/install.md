@@ -7,9 +7,13 @@ sidebar_position: 1
 
 ## 導入に必要なもの {#requirements}
 - Unity 2022.3.22f1
-- Gesture Manager (推奨)
-- Av3 Emulator (アバターギミックを使用する場合は必須、合わせてGesture Managerも)
-- Very Animation や Avapo! などのポージングツール（推奨）。なければアニメーションデータセット
+- VRCSDK3
+- Post Processing Stack v2 (自動的にインポートされます)
+
+### 推奨
+- Gesture Manager
+- Av3 Emulator (複雑なアバターギミックを使用する場合)
+- Very Animation や Avapo! などのポージングツール。なければアニメーションデータセットなど
 
 ## Avagraphyの導入方法 {#installation}
 1. Unityプロジェクトを開く
