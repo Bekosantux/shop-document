@@ -22,8 +22,8 @@ sidebar_position: 1
 
 ## 撮影の準備 {#preparation}
 ### 1. 撮影用のアバターとマテリアルを作成する
-まず、アバターをCtrl+Dで複製します。（Modular Avatarを使用している場合は、アバターを選択し `右クリック > Modular Avatar > Manual Bake Avatar` します。AvaPo!の場合も同様の案内があるはずです）  
-次に複製されたアバターを選択し、`Unity上部メニュー > ツール > Avagraphy > Material Duplicator` を開きます。  
+まず、アバターをCtrl+Dで複製します。（Modular Avatarを使用している場合は、アバターの上で `右クリック > Avagraphy > MA Avatar Bake` します。AvaPo!の場合も同様の案内があるはずです）  
+次に複製されたアバターの上で、`右クリック > Avagraphy > Material Duplicator` を開きます。  
 アバターに含まれるマテリアルが全て選択したフォルダに複製され、置き換えられます。
 
 :::tip
@@ -32,11 +32,25 @@ sidebar_position: 1
 :::
 
 ### 2. Avagraphyをシーン上に配置する
-    1. Hierarchy上で `右クリック>Avagraphy>セットアップ` または `Unity上部メニュー>ツール>Avagraphy>Setup (Select) Avagraphy` を選択
-    1. `[Avagraphy]` という名前のGameObjectが生成されるので、選択してアバター欄に撮影したいアバターを指定する
+1. Hierarchy上で `右クリック > Avagraphy > セットアップ` または `Unity上部メニュー > ツール > Avagraphy > Setup Avagraphy` を選択  
+1. `[Avagraphy]` という名前のGameObjectが生成されるので、選択してアバター欄に撮影したいアバターを指定する
 
 ### 3. Gesture ManagerやAv3 Emulatorを導入する (任意)
 アバターの動きを再現したい場合は、Gesture ManagerやAv3 Emulatorを導入してください。  
 PhysBoneを使用したいだけの場合はこれらは不要です。
 
 ### [撮影の流れ](../photographing) に続きます。
+
+
+<br/>
+<br/>
+
+
+<details>
+<summary>Avagraphyを削除する</summary>
+
+Avagraphyをプロジェクトから削除する場合、 `上部メニュー > ツール > Avagraphy > Delete Avagraphy` を選択してください。  
+Avagraphyのみを削除するか、PPv2ごと削除するか出来ます。
+
+[Avagraphy] オブジェクトは手動で削除する必要があります。
+</details>
