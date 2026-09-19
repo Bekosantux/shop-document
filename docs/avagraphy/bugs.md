@@ -13,6 +13,3 @@ sidebar_position: 10
 ### [公式Discordサーバーはこちら](https://discord.gg/ppMBspNnsc)
 
 ---
-## 既知の不具合
-- 風シミュの末端ボーンが変になる
-- 遮蔽体が後ろにある場合に投影・本影が消える

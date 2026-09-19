@@ -29,7 +29,7 @@ sidebar_position: 1
 ![マテリアル複製](contents/materialDuplicator.png)
 
 :::tip
-衣装違いのアバターを複製する場合、同じ場所にマテリアルを複製すれば、（マテリアル名が同じなら）自動的にマテリアルが使い回されます。  
+衣装違いのアバターを複製する場合、コピー先フォルダを揃えれば、（マテリアル名が同じなら）コピー済みマテリアルが自動的に使い回されます。  
 アバター側のマテリアルを再設定する必要はありません。
 :::
 
@@ -52,8 +52,7 @@ PhysBoneを使用したいだけの場合はこれらは不要です。
 <details>
 <summary>Avagraphyを削除する</summary>
 
-Avagraphyをプロジェクトから削除する場合、 `上部メニュー > ツール > Avagraphy > Delete Avagraphy` を選択してください。  
-Avagraphyのみを削除するか、PPv2ごと削除するか出来ます。
-
-[Avagraphy] オブジェクトは手動で削除する必要があります。
+Avagraphyをプロジェクトから削除する場合、 BekoShop/Avagraphy を削除してください。
+ただし、この方法ではPPv2は削除されないため、完全に綺麗にしたい場合はAvagraphyの削除より前に  
+`上部メニュー > Tools > Avagraphy > Delete Post Processing Stack v2` を実行してください。
 </details>
