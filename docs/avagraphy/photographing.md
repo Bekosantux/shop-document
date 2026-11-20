@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # 撮影の流れ
 
-対象バージョン: v0.10.0
+対象バージョン: v0.11.0
 
 ---
 
@@ -108,6 +108,19 @@ AvaPo! を使用している場合は、そちらから適用しても構いま�
 - 追加後、各ライトの位置や回転を調整し、 `AvagraphyLight` で影の設定を行ってください。  
 ![ライトの追加](contents/addLight.png)
 
+### ゴボ機能 {#gobo}
+- 光源から投影される影の形を設定できます。木漏れ日などの、複雑な影を再現することが出来ます。
+- 白黒の画像を使用します(Rチャンネル)。標準では、Avagraphyを解凍したファイルの中にある `gobo` フォルダにサンプル画像が入っています。
+- Directional Light (太陽光源) と Spot Light (スポットライト) でのみ使用可能です。
+  - `タイリング`: XY軸について反復回数を設定します。
+  - `オフセット`: UVスクロールを調整します。
+  - `拡大縮小`: スケールを調整します。
+  - `回転`: 画像中心で回転させます。
+  - `適用度`: ゴボの影の強さを調整します。0にすると影が消えます。
+  - `繰り返し`: チェックを付けると、ゴボ画像の端が繰り返されます。
+  - `反転`: チェックを付けると、ゴボ画像の白黒が反転します。  
+![ゴボ](contents/goboSettings.png)
+
 ---
 ## 本影を調整する (任意) {#contact-shadow}
 - 本影は、`投影床` ([+追加した受け面](#receiver)) オブジェクトとアバターメッシュの近さによって影を表示する機能です。  
@@ -140,8 +153,26 @@ AvaPo! を使用している場合は、そちらから適用しても構いま�
 
 
 ### 影の受け面 {#receiver}
-影の受け面を配置することで、壁などのアバターの影が落ちる面を追加できます。
+- 影の受け面を配置することで、壁などのアバターの影が落ちる面を追加できます。
 遮蔽面と同様に形状を選び、`受け面を生成` ボタンで生成してください。
+
+### 遮蔽マスク {#occlusion-mask}
+- 背景画像から作成したマスクを元に、アバターを遮蔽する機能です。遮蔽面オブジェクトを置くだけでは再現が難しい、複雑な形状の遮蔽体を作成する際に使用します。  
+- GIMP や Photoshop などの画像編集ソフトで、アバターの前に来る物体を白、それ以外を黒としてマスク画像を作成してください。Photoshop などのソフトでは、AI による物体検出が便利です。  
+<div style={{display: 'flex', gap: '8px', flexWrap: 'nowrap', alignItems: 'flex-start'}}>
+  <img src={require('./contents/occluderMaskOriginal.jpg').default} alt="遮蔽マスクオリジナル画像" style={{width: '30%', height: 'auto'}} />
+  <img src={require('./contents/occluderMaskSample.png').default} alt="遮蔽マスク画像" style={{width: '30%', height: 'auto'}} />
+</div>
+この例では、左の写真から紫陽花と葉っぱをくり抜いて、右のようなマスク画像を作成しています。  
+
+マスク画像を読み込むと、「ギズモを表示」「遮蔽距離」のオプションが追加されます。  
+シーンビューでは、カメラの視錐台に沿ってマスク画像がギズモとして表示されます。ポージングでの位置合わせに使用できます。  
+遮蔽距離を動かすと、遮蔽マスクのカメラからの距離を調整できます。　　
+<div style={{display: 'flex', gap: '8px', flexWrap: 'nowrap', alignItems: 'flex-start'}}>
+  <img src={require('./contents/occluderMaskGUI.png').default} alt="遮蔽体デモ" style={{width: '30%', height: 'auto'}} />
+  <img src={require('./contents/occluderMaskUnityView.png').default} alt="遮蔽体配置" style={{width: '70%', height: 'auto'}} />
+</div>
+
 
 ---
 ## 反射面を配置する (任意) {#reflection}
